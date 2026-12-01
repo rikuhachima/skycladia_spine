@@ -8,5 +8,6 @@
   "1511": { "name": "Aeon Aha", "skel": "1511.skel", "atlas": "1511.atlas", "webp": ["1511.webp", "1511_2.webp", "1511_3.webp"] },
   "1015": { "name": "Archer", "skel": "1015.skel", "atlas": "1015.atlas", "webp": ["1015.webp", "1015_2.webp", "1015_3.webp"] },
   "8010": { "name": "Stelle", "skel": "8010.skel", "atlas": "8010.atlas", "webp": ["8010.webp", "8010_2.webp"] },
-  "1409": { "name": "Hyacine", "skel": "1409.skel", "atlas": "1409.atlas", "webp": ["1409.webp"] }
+  "1409": { "name": "Hyacine", "skel": "1409.skel", "atlas": "1409.atlas", "webp": ["1409.webp"] },
+  "1413": { "name": "Evernight", "skel": "1413.skel", "atlas": "1413.atlas", "webp": ["1413.webp", "1413_2.webp"] }
 }
