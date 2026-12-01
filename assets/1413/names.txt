@@ -1,0 +1,259 @@
+# Kamus terjemahan nama bagian untuk karakter 1413
+# Format: nama asli di file skeleton = terjemahan   (satu per baris)
+# Baris yang diawali tanda # dan baris kosong diabaikan.
+# Nama berbahasa Inggris (hair_01, flower_02, body_03, face, neck, dst) tidak dimasukkan, sudah terbaca apa adanya.
+# Nama di atlas ini berupa pinyin tanpa nada, jadi sebagian terjemahan adalah perkiraan (ditandai komentar).
+# Kunci diambil dari nama region di atlas. Nama bagian di skeleton biasanya sama, tapi
+# yang berbeda akan tetap tampil apa adanya.
+
+erding_01 = Earring 01
+erding_02 = Earring 02
+
+# perkiraan: yy diduga singkatan 阴影 (bayangan)
+face_yy_01 = Face Shadow 01
+face_yy_02 = Face Shadow 02
+face_yy_03 = Face Shadow 03
+face_yy_04 = Face Shadow 04
+face_yy_05 = Face Shadow 05
+face_yy_06 = Face Shadow 06
+face_yy_07 = Face Shadow 07
+
+# perkiraan: bisa 发饰 (hiasan rambut) atau 法师 (penyihir); dipilih hiasan rambut
+fashi_01 = Hair Ornament 01
+fashi_02 = Hair Ornament 02
+fashi_03 = Hair Ornament 03
+fashi_04 = Hair Ornament 04
+
+# perkiraan: diduga 后摆 (ujung belakang pakaian)
+houbai_01 = Back Hem 01
+houbai_02 = Back Hem 02
+houbai_03 = Back Hem 03
+houbai_04 = Back Hem 04
+houbai_05 = Back Hem 05
+houbai_06 = Back Hem 06
+houbai_07 = Back Hem 07
+houbai_08 = Back Hem 08
+houbai_09 = Back Hem 09
+houbai_10 = Back Hem 10
+houbai_11 = Back Hem 11
+houbai_12 = Back Hem 12
+houbai_13 = Back Hem 13
+houbai_14 = Back Hem 14
+houbai_15 = Back Hem 15
+houbai_16 = Back Hem 16
+houbai_17 = Back Hem 17
+houbai_18 = Back Hem 18
+houbai_19 = Back Hem 19
+houbai_20 = Back Hem 20
+houbai_21 = Back Hem 21
+houbai_22 = Back Hem 22
+houbai_23 = Back Hem 23
+houbai_24 = Back Hem 24
+houbai_25 = Back Hem 25
+houbai_26 = Back Hem 26
+
+huaban_01 = Petal 01
+huaban_02 = Petal 02
+huaban_03 = Petal 03
+huaban_04 = Petal 04
+huaban_05 = Petal 05
+huaban_06 = Petal 06
+huaban_07 = Petal 07
+huaban_08 = Petal 08
+huaban_09 = Petal 09
+huaban_10 = Petal 10
+huaban_11 = Petal 11
+huaban_12 = Petal 12
+huaban_13 = Petal 13
+huaban_14 = Petal 14
+huaban_15 = Petal 15
+huaban_16 = Petal 16
+huaban_17 = Petal 17
+
+# perkiraan: yy diduga 阴影 (bayangan)
+huaban_yy = Petal Shadow
+
+# perkiraan: jing bisa 镜 (cermin) atau 晶 (kristal)
+jinghua = Crystal Flower
+
+lazhu_01 = Candle 01
+lazhu_02 = Candle 02
+lazhu_03 = Candle 03
+lazhu_04 = Candle 04
+lazhu_05 = Candle 05
+lazhu_06 = Candle 06
+lazhu_07 = Candle 07
+lazhu_08 = Candle 08
+
+# perkiraan: shuimu bisa 水母 (ubur-ubur) atau 水幕 (tirai air); dipilih ubur-ubur
+shuimu_01 = Jellyfish 01
+shuimu_02 = Jellyfish 02
+shuimu_03 = Jellyfish 03
+shuimu_04 = Jellyfish 04
+shuimu_05 = Jellyfish 05
+shuimu_06 = Jellyfish 06
+shuimu_07 = Jellyfish 07
+shuimu_08 = Jellyfish 08
+shuimu_09 = Jellyfish 09
+shuimu_10 = Jellyfish 10
+shuimu_11 = Jellyfish 11
+shuimu_12 = Jellyfish 12
+shuimu_13 = Jellyfish 13
+shuimu_14 = Jellyfish 14
+shuimu_15 = Jellyfish 15
+shuimu_16 = Jellyfish 16
+shuimu_17 = Jellyfish 17
+shuimu_18 = Jellyfish 18
+shuimu_19 = Jellyfish 19
+shuimu_20 = Jellyfish 20
+shuimu_21 = Jellyfish 21
+shuimu_22 = Jellyfish 22
+shuimu_23 = Jellyfish 23
+shuimu_24 = Jellyfish 24
+shuimu_25 = Jellyfish 25
+shuimu_26 = Jellyfish 26
+shuimu_27 = Jellyfish 27
+shuimu_28 = Jellyfish 28
+shuimu_29 = Jellyfish 29
+shuimu_30 = Jellyfish 30
+
+# perkiraan: diduga 衣饰 (hiasan pakaian)
+yishi_01 = Clothing Ornament 01
+yishi_02 = Clothing Ornament 02
+yishi_03 = Clothing Ornament 03
+yishi_04 = Clothing Ornament 04
+yishi_05 = Clothing Ornament 05
+yishi_06 = Clothing Ornament 06
+
+youbi_01 = Right Arm 01
+youbi_02 = Right Arm 02
+youbi_03 = Right Arm 03
+youbi_04 = Right Arm 04
+youbi_05 = Right Arm 05
+youbi_06 = Right Arm 06
+youbi_07 = Right Arm 07
+
+youshangjie_01 = Right Upper Eyelash 01
+youshangjie_03 = Right Upper Eyelash 03
+youshangjie_04 = Right Upper Eyelash 04
+
+youshangyanxian_01 = Right Upper Eyeliner 01
+youshangyanxian_02 = Right Upper Eyeliner 02
+youshangyanxian_03 = Right Upper Eyeliner 03
+
+youshou_01 = Right Hand 01
+youshou_02 = Right Hand 02
+youshou_03 = Right Hand 03
+youshou_04 = Right Hand 04
+youshou_05 = Right Hand 05
+youshou_06 = Right Hand 06
+youshou_07 = Right Hand 07
+youshou_08 = Right Hand 08
+youshou_09 = Right Hand 09
+youshou_10 = Right Hand 10
+youshou_11 = Right Hand 11
+youshou_12 = Right Hand 12
+youshou_13 = Right Hand 13
+youshou_14 = Right Hand 14
+youshou_15 = Right Hand 15
+youshou_16 = Right Hand 16
+youshou_17 = Right Hand 17
+
+youshuangyanpi = Right Double Eyelid
+
+youtui_01 = Right Leg 01
+youtui_02 = Right Leg 02
+youtui_03 = Right Leg 03
+youtui_04 = Right Leg 04
+youtui_05 = Right Leg 05
+youtui_06 = Right Leg 06
+youtui_07 = Right Leg 07
+
+youxiajie_01 = Right Lower Eyelash 01
+youxiajie_02 = Right Lower Eyelash 02
+
+youxiayanxian = Right Lower Eyeliner
+
+youyan = Right Eye
+
+youyanbai = Right Eye White
+
+youyanjie = Right Eyelash
+
+youyanying = Right Eye Shadow
+
+zuobi_01 = Left Arm 01
+zuobi_02 = Left Arm 02
+zuobi_03 = Left Arm 03
+zuobi_04 = Left Arm 04
+zuobi_05 = Left Arm 05
+zuobi_06 = Left Arm 06
+zuobi_07 = Left Arm 07
+zuobi_08 = Left Arm 08
+zuobi_09 = Left Arm 09
+
+zuoshangjie_01 = Left Upper Eyelash 01
+zuoshangjie_02 = Left Upper Eyelash 02
+zuoshangjie_03 = Left Upper Eyelash 03
+
+zuoshangyanxian_02 = Left Upper Eyeliner 02
+
+zuoshou_01 = Left Hand 01
+zuoshou_02 = Left Hand 02
+zuoshou_03 = Left Hand 03
+zuoshou_04 = Left Hand 04
+zuoshou_05 = Left Hand 05
+zuoshou_06 = Left Hand 06
+zuoshou_07 = Left Hand 07
+zuoshou_08 = Left Hand 08
+zuoshou_09 = Left Hand 09
+zuoshou_10 = Left Hand 10
+zuoshou_11 = Left Hand 11
+zuoshou_12 = Left Hand 12
+zuoshou_13 = Left Hand 13
+zuoshou_14 = Left Hand 14
+zuoshou_15 = Left Hand 15
+
+zuoshuangyanpi = Left Double Eyelid
+
+zuotui_01 = Left Leg 01
+zuotui_02 = Left Leg 02
+zuotui_03 = Left Leg 03
+zuotui_04 = Left Leg 04
+zuotui_05 = Left Leg 05
+zuotui_06 = Left Leg 06
+
+zuoxiajie_01 = Left Lower Eyelash 01
+zuoxiajie_02 = Left Lower Eyelash 02
+
+zuoxiayanxian_02 = Left Lower Eyeliner 02
+
+zuoyan_02 = Left Eye 02
+
+zuoyanbai = Left Eye White
+
+zuoyanjie = Left Eyelash
+
+zuoyanying = Left Eye Shadow
+
+# perkiraan: yy diduga 阴影 (bayangan)
+huaban_yyS = Petal Shadow S
+
+# perkiraan: jing bisa 镜 atau 晶
+jingshuimu_04 = Crystal Jellyfish 04
+jingshuimu_05 = Crystal Jellyfish 05
+jingshuimu_06 = Crystal Jellyfish 06
+
+piaodai_01 = Ribbon 01
+piaodai_02 = Ribbon 02
+piaodai_03 = Ribbon 03
+piaodai_04 = Ribbon 04
+piaodai_05 = Ribbon 05
+piaodai_06 = Ribbon 06
+
+# perkiraan: yy diduga 阴影 (bayangan)
+yishi_yy = Clothing Ornament Shadow
+
+youmei_05 = Right Eyebrow 05
+
+zuomei_04 = Left Eyebrow 04
